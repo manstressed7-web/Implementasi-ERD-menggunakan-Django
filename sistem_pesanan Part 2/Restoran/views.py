@@ -1,3 +1,4 @@
+from django.http import HttpResponse
 from django.shortcuts import render
 
 
@@ -20,7 +21,4 @@ def restoran(request, nama):
 
 
 def menu(request, nama_menu):
-    context = {
-        'menu': nama_menu.title()
-    }
-    return render(request, 'menu.html', context)
+    return HttpResponse(f"Menu yang dipilih adalah {nama_menu.title()}")

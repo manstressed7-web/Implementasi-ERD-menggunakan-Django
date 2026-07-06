@@ -8,5 +8,5 @@ urlpatterns = [
 
     path('restoran/<str:nama>/', views.restoran, name='restoran'),
 
-    path('menu/<str:nama_menu>/', views.menu, name='menu'),
+    path('menu/<str:nama_menu>/', views.menu),
 ]
